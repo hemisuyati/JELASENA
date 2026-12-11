@@ -1,0 +1,8 @@
+{
+  "name": "JELASENA — Jelajah Sejarah Nusantara (IPAS Kelas 4)",
+  "description": "Media Pembelajaran Interaktif IPAS SD Kelas 4 Fase B topik Cerita Tentang Daerahku: Kerajaan Hindu, Buddha, Islam, dan Peninggalan Sejarah Nusantara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
